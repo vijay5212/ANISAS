@@ -1,0 +1,6 @@
+{
+  "name": "ANISAS - Network Intelligence & Security System",
+  "description": "Autonomous Network Intelligence & Security Assessment System with live BGP/ASN lookup, threat assessment, AI perception engine, and interactive network topology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
